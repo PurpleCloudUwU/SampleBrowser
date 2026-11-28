@@ -1,0 +1,18 @@
+# Dependencies and environments (npm install / npm run setup:vst recreate them)
+node_modules/
+.venv/
+
+# Builds (npm run build:app); the app is published as a GitHub release
+release/
+dist/
+
+# Personal data: crates, tags, themes, images, library index, log
+data/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Local tool settings
+.claude/
+*.log

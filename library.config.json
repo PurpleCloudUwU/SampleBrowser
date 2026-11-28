@@ -1,0 +1,10 @@
+{
+  "roots": [
+    { "id": "samples", "label": "Samples", "path": "~/Samples" },
+    { "id": "splice", "label": "Splice", "path": "~/Documents/Ableton/User Library/Samples/Splice" },
+    { "id": "splice-app", "label": "Splice App", "path": "~/Documents/Splice" },
+    { "id": "serum", "label": "Serum 2", "path": "~/Documents/Xfer/Serum 2 Presets/Presets", "only": [".serumpreset"] },
+    { "id": "vital", "label": "Vital", "path": "~/Documents/Vital", "only": [".vital"] },
+    { "id": "live", "label": "Live", "path": "~/Documents/Ableton/User Library/Presets", "only": [".adg", ".adv"] }
+  ]
+}
